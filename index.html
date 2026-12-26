@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherNow - Weather Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">☀ WeatherNow</h2>
+            <span class="nav-text">Your Daily Weather Companion</span>
+        </nav>
+    </header>
+
+    <main>
+        <section class="weather-container">
+
+            <h1>Check Your Weather</h1>
+            <p class="subtitle">
+                Get real-time weather updates for any city.
+            </p>
+
+            <!-- Search Box -->
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Enter city name..."
+                    autocomplete="off"
+                >
+                <button id="searchBtn">Search</button>
+            </div>
+
+            <!-- Loading Spinner -->
+            <div id="loading" class="loading-container" hidden>
+                <div class="spinner"></div>
+                <p>Fetching weather data...</p>
+            </div>
+
+            <!-- Error Message -->
+            <p id="error" class="error" role="alert"></p>
+
+            <!-- Weather Card -->
+            <div class="weather-card" id="weatherCard" hidden>
+
+                <h2 id="cityName"></h2>
+
+                <div class="weather-icon" id="weatherIcon"></div>
+
+                <h1 id="temperature"></h1>
+
+                <p id="description"></p>
+
+                <div class="weather-details">
+
+                    <div>
+                        <h3>💧 Humidity</h3>
+                        <p id="humidity"></p>
+                    </div>
+
+                    <div>
+                        <h3>💨 Wind Speed</h3>
+                        <p id="wind"></p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Recent Search History -->
+            <div class="history-section">
+                <h3>Recent Searches</h3>
+                <ul id="searchHistory"></ul>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 WeatherNow. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
